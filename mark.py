@@ -11,3 +11,6 @@ if __name__ == "__main__":
     marks = 82
     print("Marks:", marks)
     print("Grade:", calculate_grade(marks))
+
+def total(marks_list):
+    return sum(marks_list)
